@@ -10,4 +10,4 @@ Explore:
 - Planning and Budgeting
 - Home Addition Cost Calculator
 
-Website: https://home-additions.site
+Website: https://homeadditions.site
